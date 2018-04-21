@@ -44,8 +44,8 @@ If straight car
 
 For example, 
   - a downhill race
-  - an AE-86 with +1 cornering and +1 straight on downhill
-  - a R32 with -1 cornering and +3 straight on downhill
+  - an AE-86 with +2 cornering and +2 straight on downhill
+  - a R32 with 0 cornering and +4 straight on downhill
   - a corner with 2
   - a straight with 3
   - a straight with 1
@@ -54,12 +54,12 @@ For example,
   The sum total of this would be
   ```
     AE-86     R32
-      2         -2
-      3          9
-      1          3
-      3         -3
+       4         0
+       6        12
+       2         4
+       6         0
     -------   -------
-      9          7     the AE86 wins
+      18        16     the AE86 wins
   ```
 # Card Types
 
@@ -76,8 +76,8 @@ For example,
 ╠═══════════════════╣
 ║        DH    UH   ║
 ║ ━━━━━━━━━━━━━━━━━ ║
-║   C    +1    +3   ║
-║   S    +1    -1   ║
+║   C    +2    +3   ║
+║   S    +2    -1   ║
 ║ ━━━━━━━━━━━━━━━━━ ║
 ║ Special ability   ║
 ╚═══════════════════╝
@@ -85,7 +85,7 @@ For example,
 
 The player is required to use a single car for the duration of the battle.  This card is included in the deck, but is automatically drawn and played at the beginning of the game.  In addition to determining the stat bonuses within a race for the player, Cars may have a special ability that may only be used once per race.
 
-When it comes to designing cards, all cars must be balanced to have a sum total of positive 2 in each Downhill and Uphill performance.  Cards indicate the performance in a table on the bottom area.  A single value may not exceed an absolute value of 5.
+When it comes to designing cards, all cars must be balanced to have a sum total of positive 4 in each Downhill and Uphill performance.  Cards indicate the performance in a table on the bottom area.  A single value may not exceed an absolute value of 5.
 
 Special ability examples
 - Gutter Drift - +1 to cornering
