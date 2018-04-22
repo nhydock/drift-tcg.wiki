@@ -14,6 +14,8 @@ Additionally, players start the game by drawing 12 cards from the deck (in addit
 
 Players take alternating turns, playing a single card with one.  A battle is over when both players have folded their hand.  If a player does not have any cards at the end of their turn, they automatically fold.  If a player does not have any cards at the start of a battle, they automatic lose that battle.
 
+When a player uses a Disaster or Tuneup card that affects the road, it applies to the most recently laid part of the track.
+
 ## Deck Building
 
 Decks may consist of up to the following
