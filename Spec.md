@@ -8,7 +8,7 @@ At the beginning of a race, players will flip 2 coins
 - First coin will determine if the first battle will be uphill or downhill, with the race alternating with each match
 - Second coin flip will determine who gets to play a card first
 
-Additionally, players start the game by drawing 12 cards from the deck (in addition to the Car card).  They must use these cards for all 3 matches.
+Additionally, players start the game by drawing 10 cards from the deck (in addition to the Car card).  They must strategically use these cards for all 3 matches.
 
 ## Order of Play
 
@@ -25,7 +25,12 @@ Decks may consist of up to the following
 - 10 Disasters
 - 35 Roads
 
-A bare minimum deck may, of course, only consist of 12 cards
+A bare minimum deck may, of course, only consist of 11 cards.  This means you may have at minimum
+
+- 1 Car
+- 0 Tune-Ups
+- 0 Disasters
+- 10 Roads
 
 ## Calculating Score
 
@@ -107,32 +112,40 @@ Special ability examples
 ║ │               │ ║
 ║ └───────────────┘ ║
 ╠═══════════════════╣
-║        DH    UH   ║
-║ ━━━━━━━━━━━━━━━━━ ║
-║         1     3   ║
-║ ━━━━━━━━━━━━━━━━━ ║
+║         5  [****] ║
+║  Description      ║
 ║                   ║
 ╚═══════════════════╝
 ```
-Road cars are identical in design and scoring as Cars, except they do not have a special ability.
-A road's total can add up to an absolute value of 10, with a single value not exceeding an absolute value of 7
+Road cards represent the track that you and an opponent will create over the course of a battle.
+They have a fixed point value and can either be a corner or straight away type, which will determine how a car performs on it.
+
+Because road cards are common, necessary to have a battle, and have a fixed point value associated with them, to provide balance to the game you may only have a limited amount of each.
+
+- 1 star = unlimited
+- 2 star = 15
+- 3 star = 10
+- 4 star = 8
+- 5 star = 3
 
 ## Tune-Ups
 
 Tune-ups are cards that may be played to grant bonuses to the players car in the race.
+They can either affect a player's performance on the most recent road tile, or give them an overall bonus.
+
 Some types of tune-ups are
  - supercharger, +2 bonus on straight
  - jump, nullify the effects of a single corner
  - hyper-focused, draw 2 cards
  - gutter drift, +2 bonus on corner
- - blindspot, swap bonus with opponent on a single road in play
+ - blindspot, ignore road type and multiply value by highest stat
 
 ## Disasters
 
 Disaster cards may be played to have impact on the field of play for both players
 Some types of disasters are
- - oil slick, nullify a corner road in play
- - landslide, nullify a straight road in play
- - rain, cornering -1
+ - Oil slick, nullify previous road card (if corner)
+ - Landslide, nullify previous road card (if straight)
+ - Rain, cornering -1
+ - Gravel, straight -1
  - Gum-Tape Death Match - cornering is halved
- - lonely driver, negative effects are doubled
