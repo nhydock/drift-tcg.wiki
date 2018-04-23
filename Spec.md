@@ -1,34 +1,31 @@
-# Rules
+# Ways To Play
 
-Touge Card Game is all about point-to-point street races between 2 racers.  While there are many ways you could play, the primary rules follow a best of 3 battles per race.
-
-## Starting a game
-
-At the beginning of a race, players will flip 2 coins
-- First coin will determine if the first battle will be uphill or downhill, with the race alternating with each match
-- Second coin flip will determine who gets to play a card first
-
-Additionally, players start the game by drawing 10 cards from the deck (in addition to the Car card).  They must strategically use these cards for all 3 matches.
-
-## Order of Play
+Touge Card Game is all about point-to-point street races between 2 racers.
 
 There's 2 ways to play Touge
-### Time Attack
-Players draw 10 cards at the beginning of the race.
+## Time Attack
+Players reveal their car and draw 10 cards at the beginning of the race.  They must strategically use these cards for all 3 matches.
+
+To  decide the leader and direction of the battle, next are 2 coin flips
+- First coin will determine if the first battle will be uphill or downhill, with the race alternating with each battle
+- Second coin flip will determine who gets to play a card first, this person is the leader
+
+Alternatively, in the spirit of fair racing instead of luck, players may agree to which direction they wish to race and who leads.
 
 With each battle, players build a new road to race on, making each uphill and downhill challenge unique.  
 
-Players take alternating turns, playing a single card each time or electing to fold.  A battle is over when both players have folded their hand.  If a player does not have any cards at the end of their turn, they automatically fold.  If a player does not have any cards at the start of a battle, they automatic lose that battle.
+Players take alternating turns, playing a single card each time or electing to fold.  When a player uses a Disaster or Tuneup card that affects the road, it applies to the most recently laid part of the track.
+If a player does not have any cards at the end of their turn, they automatically fold.
 
-When a player uses a Disaster or Tuneup card that affects the road, it applies to the most recently laid part of the track.
+A battle is over when both players have folded their hand.    
 
 Races are best 2 of 3 battles
 
-#### Win Condition
+### Win Condition
 
 Player with the most points at the end of a battle wins.
 
-### Cat and Mouse/Sudden Death
+## Cat and Mouse/Sudden Death
 In this style a battle consists of both an uphill and a downhill if it takes long enough.  Unlike Time Attack, Cat and Mouse takes place over a series of phases.
 
 Phase 0
@@ -56,27 +53,11 @@ If no one wins the battle, players discard their hand and all played tuneups bac
 
 If no one wins after 3 battles, the race is a draw.
 
-#### Win conditions
+### Win conditions
   - if the starting leader is ahead by 10 points after a section
   - if the starting follower passes the leading player and maintains the lead until the end of a the course
 
-## Deck Building
-
-Decks may consist of up to the following
-
-- 1 Car (required)
-- 10 Tune-Ups
-- 10 Disasters
-- 35 Roads
-
-A bare minimum deck may consist of 11 cards.  This means you may have at minimum
-
-- 1 Car
-- 0 Tune-Ups
-- 0 Disasters
-- 10 Roads
-
-## Calculating Score
+# Calculating Score
 
 All road cards have a skill grid on them that tells you how much that road is worth as a base point value.
 All car cards have a skill grid on them that tells you how much to add to values.
@@ -193,3 +174,20 @@ Some types of disasters are
  - Rain, cornering -1
  - Gravel, straight -1
  - Gum-Tape Death Match - cornering is halved
+
+
+# Deck Building
+
+Decks may consist of up to the following
+
+- 1 Car (required)
+- 10 Tune-Ups
+- 10 Disasters
+- 35 Roads
+
+A bare minimum deck may consist of 11 cards.  This means you may have at minimum
+
+- 1 Car
+- 0 Tune-Ups
+- 0 Disasters
+- 10 Roads
