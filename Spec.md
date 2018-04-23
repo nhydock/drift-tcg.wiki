@@ -159,8 +159,8 @@ If no one wins after 3 battles, the race is a draw.
 
 # Calculating Score
 
-All road cards have a skill grid on them that tells you how much that road is worth as a base point value.
-All car cards have a skill grid on them that tells you how much to multiply road values by
+All road cards have a fixed point value on them.
+All car cards have a skill grid on them that tells you how much to multiply road values by.
 
 For example, 
   - a downhill time attack race
@@ -170,6 +170,7 @@ For example,
   - a straight with 3
   - a straight with 1
   - a corner with 3
+
   
   The sum total of this would be
   ```
