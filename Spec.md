@@ -83,19 +83,14 @@ Some types of disasters are
 
 # Deck Building
 
-Decks may consist of up to the following
+The starter deck that Touge comes with consists of the following
 
-- 1 Car (required)
-- 10 Tune-Ups
-- 10 Disasters
-- 35 Roads
+- 4 Cars
+- 15 Tune-Ups
+- 15 Disasters
+- 50 Roads
 
-A bare minimum deck may consist of 11 cards, so you may have enough cards to play either style of Touge.  This means you may have at minimum
-
-- 1 Car
-- 0 Tune-Ups
-- 0 Disasters
-- 10 Roads
+You can acquire more cards by purchasing themed expansion packs (such as the "Akina Pass" or "Tsubaki Line" packs) which consist of more cars and special road pieces unique to each mountain pass.
 
 # Ways To Play
 
@@ -114,7 +109,7 @@ Alternatively, in the spirit of fair racing instead of luck, players may agree t
 
 With each battle, players build a new road to race on, making each uphill and downhill challenge unique.  
 
-Players draw 7 cards at the beginning of each battle and may redraw 2 cards.
+Players draw 7 cards from the deck at the beginning of each battle and may redraw 2 cards.
 
 Players take alternating turns, playing a single card each time or electing to pass their turn.
 If a player does not have any cards at the end of their turn, they automatically pass.
