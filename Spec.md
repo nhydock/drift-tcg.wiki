@@ -59,7 +59,19 @@ Because road cards are common, necessary to have a battle, and have a fixed poin
 - 5 star = 2
 
 ## Tune-Ups
-
+```
+╔═══════════════════╗
+║ Name              ║
+║ ┌───────────────┐ ║
+║ │               │ ║
+║ │ Picture       │ ║
+║ │               │ ║
+║ └───────────────┘ ║
+╠═══════════════════╣
+║  Description      ║
+║         [Ability] ║
+╚═══════════════════╝
+```
 Tune-ups are cards that may be played to grant bonuses to the players car in the race.
 They can either affect a player's performance on a single road tile, or give them an overall bonus.
 
@@ -71,8 +83,20 @@ Some types of tune-ups are
  - blindspot, ignore road type to your advantage
 
 ## Disasters
-
-Disaster cards may be played to have impact on the field of play for both players.  Disaster cards that affect roads may stack, and have priority over tuneups, but there may only be one Battle Disaster card in play at a time.  A Battle Disaster in play can be overridden by playing another one.
+```
+╔═══════════════════╗
+║ Name              ║
+║ ┌───────────────┐ ║
+║ │               │ ║
+║ │ Picture       │ ║
+║ │               │ ║
+║ └───────────────┘ ║
+╠═══════════════════╣
+║  Description      ║
+║         [Ability] ║
+╚═══════════════════╝
+```
+Disaster cards may be played to have impact on the field of play for both players.  Before a race begins, players will draw from their decks until the whoever draws a disaster card first.  That card is then played and remains in effect for the entirety of the race.  All other disasters in the deck may be discarded so that they may not be drawn during the battle.
 
 Some types of disasters are
  - Oil slick, nullify a road card
@@ -86,9 +110,9 @@ Some types of disasters are
 The starter deck that Touge comes with consists of the following
 
 - 4 Cars
-- 15 Tune-Ups
-- 15 Disasters
-- 50 Roads
+- 30 Tune-Ups
+- 10 Disasters
+- 50 Roads (25*, 15**, 8***, 5****, 2*****)
 
 You can acquire more cards by purchasing themed expansion packs (such as the "Akina Pass" or "Tsubaki Line" packs) which consist of more cars and special road pieces unique to each mountain pass.
 
@@ -101,44 +125,51 @@ There's 2 ways to play Touge, Time Attack and Sudden Death.  Before choosing whi
 ## Time Attack
 In this style, a battle consists of driving in one direction to the end of the course as fast as possible.
 
-To  decide the leader and direction of the first battle, 2 coin flips take place
-- First coin will determine if the first battle will be uphill or downhill, with the race alternating with each battle
-- Second coin flip will determine who gets to play a card first, this person is the leader
+To  decide the leader and direction of the first battle are usually determined by coin flips.  However, in the spirit of fair racing instead of luck, players may agree to which direction they wish to race and who leads.  These alternate with each battle of the race.
 
-Alternatively, in the spirit of fair racing instead of luck, players may agree to which direction they wish to race and who leads.  These alternate with each battle of the race.
+In time attack, players build a new road to race on, making each uphill and downhill challenge unique.  
 
-With each battle, players build a new road to race on, making each uphill and downhill challenge unique.  
+Phase 0
+  - Players flip a coin to decide the starting direction of the race, downhill or uphill
+  - Players flip another coin to decide who is leading first
+  - Players draw to determine the race disaster, discard all other disasters, then reshuffle
 
-Players draw 7 cards from the deck at the beginning of each battle and may redraw 2 cards.
+Phase 1
+  - Players draw 7 cards and may redraw 2 cards
 
-Players take alternating turns, playing a single card each time or electing to pass their turn.
-If a player does not have any cards at the end of their turn, they automatically pass.
+Phase 2
+  - Players alternate to build a track with their cards.  
+  - It is not required to play all road cards in your hand
 
-A battle is over when both players have elected to pass their turn at the same time.  After a winner is determined, all cards are returned to the players' deck and shuffled.
+Phase 3
+  - Players play whatever tuneup cards they want to
+
+Phase 4
+  - Players step through the course together and calculate the winner at the end of the road
+  - After a winner is determined, all cards are returned to the players' deck and shuffled.
+  - Repeat from phase 1, with course direction and leader alternating with each battle
 
 ### Win Condition
 Player with the most points at the end of a battle wins.
 Races are best 2 of 3 battles
 
 ## Sudden Death/Cat and Mouse
-In this style a battle consists of both an uphill and a downhill if it takes long enough.  Unlike Time Attack, Sudden Death takes place over a series of phases.
+In this style a battle consists of both an uphill and a downhill if it takes long enough.  The biggest difference is the same road is used repeatedly instead of making a new one with each battle.
 
 Phase 0
-  - Players draw 10 cards and may redraw 2 cards
   - Players flip a coin to decide the starting direction of the race, downhill or uphill
   - Players flip another coin to decide who is leading first
+  - Players draw to determine the race disaster, discard all other disasters, then reshuffle
+  - Players draw 10 cards and may redraw 2 cards
 
 Phase 1
   - Players alternate to build a track with their cards.  
   - It is not required to play all road cards in your hand.
 
 Phase 2
-  - Players play whatever disasters cards they want to
-
-Phase 3
   - Players play whatever tuneup cards they want to
 
-Phase 4
+Phase 3
   - Players step through the course together
   - Calculating a players score at each section of road
 
@@ -158,16 +189,14 @@ All road cards have a fixed point value on them.
 All car cards have a skill grid on them that tells you how much to multiply road values by.
 
 For example, 
-  - a downhill time attack race
-  - an AE-86 with +2 cornering and +2 straight on downhill
-  - a R32 with 0 cornering and +4 straight on downhill
-  - a corner with 2
-  - a straight with 3
-  - a straight with 1
-  - a corner with 3
-
+  - an AE-86 with +2 cornering and +2 straight on downhill, +3 cornering and +1 straight on uphill
+  - a R32 with 0 cornering and +4 straight on downhill, +2 cornering and +2 straight on uphill
+  - a corner with 2D/3U
+  - a straight with 3D/1U
+  - a straight with 1D/2U
+  - a corner with 1D/3D
   
-  The sum total of this would be
+  The sum total of this would be in a downhill time attack race
   ```
     AE-86     R32
        4         0
@@ -177,6 +206,14 @@ For example,
     -------   -------
       18        16     the AE86 wins
   ```
-
-# Additional Advice
-When playing disaster or tuneup cards that affect a single road card, it is advised to place tokens onto the affected card to keep track of how many points to remove or add.  Tokens should be either coins with distinct sides, or even something like colored gems where the color marks the affect.
+  Swapped for an uphill battle though,
+  ```
+    AE-86     R32
+       9         6
+       1         2
+       2         4
+       3         6
+    -------   -------
+      15        18     the R32 wins
+  ```
+If either player were to use tuneup cars on specific parts of the road, or with a bad enough disaster card, these results could be completely different, which makes racing fun.
